@@ -1,0 +1,17 @@
+# Conditional backlog after pilot
+
+**Status:** Unscheduled until the [phase gate](phases.md) and data-rights requirements hold. Priority P1 indicates foundation work for that phase. P2 indicates optional work that needs separate evidence and approval.
+
+| Ticket | Phase / priority / owner | Deliverable and acceptance | Dependencies | Required verification |
+| --- | --- | --- | --- | --- |
+| MASAR-022 | 4 / P1 / Data | Reproducible aggregate counts by approved scope with provenance, distinct denominator flags and suppression. Report volume described as participation or evidence intake | MASAR-020, source audit and approved aggregation | Recompute from synthetic fixture and versioned approved input, verify count and suppression thresholds |
+| MASAR-023 | 4 / P1 / Research | Test traffic exposure coverage for each road class and period. Publish an exposure-normalized measure only after comparable numerator, denominator, coverage and uncertainty tests pass | MASAR-022 and lawful exposure acquisition | Unit alignment, missing periods, confidence interval and sensitivity review |
+| MASAR-024 | 4 / P2 / Research | Validate crash registry import only for permissioned records with consistent definitions, versioned provenance, privacy aggregation and documented incompleteness | MASAR-022, signed data terms and ethics review | Cross-source duplicate review, re-identification assessment, withheld small cells |
+| MASAR-025 | 4 / P2 / Product | Scope preventive resource material with named evidence reviewer and retention of public accessibility; approvals for risky real-time channels require a separately signed safety case | MASAR-020, credible education source | Accessibility checks, independent claim review, driving-interaction usability scenario |
+| MASAR-026 | 5 / P1 / Partnerships | Run a scoped agreement with permitted purpose, privacy controls, access expiry, correction accountability and withdrawal provisions | MASAR-020, MASAR-022, legal and partner review | Synthetic export, agreement audit and revocation drill |
+| MASAR-027 | 5 / P1 / Research | Open an approved aggregate catalogue with release methodology, licence and versioned corrections. Apply suppression to downloads and views consistently | MASAR-022, MASAR-026 as applicable to partner inputs | Re-identification review and export/display parity |
+| MASAR-028 | 5 / P2 / Privacy | Evaluate whether evidence media solves a measured verification problem and whether safe processing is proportionate. Require pre-publication redaction QC and an independent authorization before live testing | MASAR-020, privacy impact analysis and counsel | Simulated recognizable faces, plates and location metadata handled correctly; failure stays private |
+| MASAR-029 | 6 / P1 / Operations | Replicate pilot in distinct regions with verified local staffing, evaluation comparability and public coverage notes | MASAR-020, MASAR-022, documented funding and regional data rights | Restore/scaling drill and independent region operating-plan audit |
+| MASAR-030 | 6 / P1 / Steering | Approve phased national expansion only with published methodology, sustainable funding and evidence from multiple geographic contexts | MASAR-027, MASAR-029 | External methodology review, cost stress scenario, oversight decision record |
+
+Hold optional proposals when alternatives meet the underlying user need. Separate feasibility, legal clearance, implementation and public-release approval in every ticket. An active partnership request carries no assurance of access, a data feed or coverage.
